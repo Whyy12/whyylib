@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "whyylib",
+  "version": "${version}",
+  "name": "WhyyLib",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/whyylib/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "dev.whyy.client.WhyyLibDataGenerator"
+    ],
+    "client": [
+      "dev.whyy.client.WhyyLibClient"
+    ],
+    "main": [
+      "dev.whyy.WhyyLib"
+    ]
+  },
+  "mixins": [
+    "whyylib.mixins.json",
+    {
+      "config": "whyylib.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+  }
+}
