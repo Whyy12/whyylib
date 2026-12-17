@@ -1,4 +1,4 @@
-package dev.whyy.client.translation;
+package dev.whyy.whyylib.client.translation;
 
 import org.jspecify.annotations.NonNull;
 

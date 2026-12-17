@@ -11,10 +11,10 @@
   "environment": "client",
   "entrypoints": {
     "fabric-datagen": [
-      "dev.whyy.client.WhyyLibDataGenerator"
+      "dev.whyy.whyylib.client.WhyyLibDataGenerator"
     ],
     "client": [
-      "dev.whyy.client.WhyyLibClient"
+      "dev.whyy.whyylib.client.WhyyLibClient"
     ],
     "main": [
       "dev.whyy.WhyyLib"

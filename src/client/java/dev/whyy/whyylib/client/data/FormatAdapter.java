@@ -1,4 +1,4 @@
-package dev.whyy.client.data;
+package dev.whyy.whyylib.client.data;
 
 import com.mojang.serialization.DynamicOps;
 

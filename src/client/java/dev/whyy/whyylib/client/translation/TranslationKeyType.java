@@ -1,4 +1,4 @@
-package dev.whyy.client.translation;
+package dev.whyy.whyylib.client.translation;
 
 public class TranslationKeyType {
     public static final TranslationKeyType BLOCK = new TranslationKeyType("block.{modid}.{name}");

@@ -1,12 +1,11 @@
-package dev.whyy.client.data.adapters;
+package dev.whyy.whyylib.client.data.adapters;
 
 import com.google.gson.Gson;
 import com.google.gson.JsonElement;
-import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
 import com.mojang.serialization.DynamicOps;
 import com.mojang.serialization.JsonOps;
-import dev.whyy.client.data.FormatAdapter;
+import dev.whyy.whyylib.client.data.FormatAdapter;
 
 import java.io.BufferedReader;
 import java.io.BufferedWriter;

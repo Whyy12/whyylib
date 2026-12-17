@@ -1,4 +1,4 @@
-package dev.whyy.client;
+package dev.whyy.whyylib.client;
 
 import net.fabricmc.api.ClientModInitializer;
 import org.slf4j.Logger;
